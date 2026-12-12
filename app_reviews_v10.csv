@@ -1,0 +1,41 @@
+review_id,rating,category,length,version
+REV-1001,5.0,UI/Design,427.0,v2.0
+REV-1002,1.0,Feature Request,48.0,v1.2
+REV-1003,4.0,Performance,28.0,v2.0
+REV-1004,4.0,Crash/Bug,310.0,v2.0
+REV-1005,,Crash/Bug,297.0,v2.0
+REV-1006,2.0,Feature Request,365.0,v1.2
+REV-1007,1.0,Praise,363.0,v1.2
+REV-1008,5.0,Feature Request,137.0,v1.2
+REV-1009,1.0,Crash/Bug,39.0,v1.1
+REV-1010,1.0,Crash/Bug,76.0,v1.2
+REV-1011,4.0,Performance,104.0,v2.0
+REV-1012,5.0,Feature Request,268.0,v1.0
+REV-1013,1.0,Performance,298.0,v1.1
+REV-1014,4.0,Crash/Bug,203.0,v1.1
+REV-1015,5.0,Praise,78.0,v1.1
+REV-1016,4.0,,434.0,v2.0
+REV-1017,4.0,Praise,391.0,v1.1
+REV-1018,2.0,Praise,259.0,v2.0
+REV-1019,5.0,Performance,298.0,v1.2
+REV-1020,4.0,Billing,441.0,v1.1
+REV-1021,4.0,Crash/Bug,362.0,v2.0
+REV-1022,1.0,Feature Request,258.0,v1.1
+REV-1023,3.0,Feature Request,66.0,v1.1
+REV-1024,4.0,Crash/Bug,115.0,v2.0
+REV-1025,3.0,UI/Design,293.0,v2.0
+REV-1026,3.0,UI/Design,311.0,v1.0
+REV-1027,4.0,Feature Request,234.0,v1.0
+REV-1028,4.0,Crash/Bug,426.0,v1.1
+REV-1029,4.0,Performance,,v1.1
+REV-1030,4.0,Praise,153.0,v1.0
+REV-1031,5.0,UI/Design,184.0,v1.1
+REV-1032,4.0,Billing,382.0,v2.0
+REV-1033,5.0,UI/Design,226.0,v2.0
+REV-1034,2.0,Performance,269.0,v1.2
+REV-1035,1.0,Praise,405.0,v2.0
+REV-1036,2.0,Crash/Bug,447.0,v1.0
+REV-1037,1.0,UI/Design,279.0,v1.1
+REV-1038,5.0,UI/Design,47.0,v1.0
+REV-1039,1.0,Praise,121.0,v1.0
+REV-1040,4.0,Crash/Bug,347.0,v2.0
